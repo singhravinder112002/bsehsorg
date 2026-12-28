@@ -1,0 +1,20 @@
+[19-Oct-2025 07:01:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:01:52 UTC] PHP Warning:  Undefined array key "courses" in /home1/karnatak/public_html/admin/results.php on line 26
+[19-Oct-2025 07:02:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:02:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:07:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:10:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:14:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:14:16 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:14:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:14:55 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[19-Oct-2025 07:14:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/karnatak/public_html/libs/auth.php on line 1
+[07-Nov-2025 12:09:38 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[07-Nov-2025 12:09:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[07-Nov-2025 12:09:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[07-Nov-2025 12:11:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[08-Nov-2025 11:34:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[08-Nov-2025 11:34:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[08-Nov-2025 11:35:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[08-Nov-2025 11:41:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
+[08-Nov-2025 11:41:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home1/hsebsorg/public_html/libs/auth.php on line 1
